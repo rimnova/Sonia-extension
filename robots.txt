@@ -1,4 +1,1 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://rimnova.github.io/Sonia-extension/sitemap.xml
+User-agent: *\nAllow: /\n\nSitemap: https://rimnova.github.io/Sonia-extension/sitemap.xml\n
