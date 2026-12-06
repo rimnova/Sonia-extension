@@ -33,7 +33,7 @@ All six remain visible in the services section. Only Classic, Spiky, and Volume 
 - Online booking is not active; contact via phone or Instagram.
 - Gallery has six real images, category filters, and lightbox.
 - All Instagram links and structured data use `sonia___extension`. Email remains `soniyababol.1389@gmail.com`.
-- Preserve the original `assets/sonia-logo.jpg` when merging into the existing repository. Text wordmark fallback remains enabled.
+- The supplied transparent primary logo is included at `assets/sonia-logo.png` and referenced by the header, favicon, Apple touch icon, and structured metadata.
 
 ## Publishing
 - GitHub repository: `rimnova/Sonia-extension`, branch previously identified as `main`.
